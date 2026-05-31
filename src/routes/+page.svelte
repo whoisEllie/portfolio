@@ -76,9 +76,10 @@
 			I'm a game & software developer with a deep love for technical design. <br /><br />
 
 			Currently, I work as a software engineer at <a href="#bloxd">Bloxd</a>, building and
-			maintaining multiplayer games for millions of players around the world. In my spare time, I
-			build & maintain an open-source plugin called
-			<a href="#fpscore">FPS Core</a> and work on a multiplayer game called
+			maintaining multiplayer games for 17m+ players worldwide. I develop and ship new gaming experiences
+			using our custom TypeScript engine, contributing to infrastructure that scales to millions of concurrent
+			users across web and mobile platforms. In my spare time, I build & maintain an open-source plugin
+			called <a href="#fpscore">FPS Core</a> and work on a multiplayer game called
 			<a href="#warbound">Warbound</a>.
 			<br /><br />I have a Masters degree in Computer Science from the University of Exeter, and
 			prior to my time at Bloxd, I worked at
@@ -96,7 +97,7 @@
 				Role="Software Engineer"
 				url="https://bloxd.io/"
 				id="bloxd"
-				Description="Shipped new games, including Fishing, to Bloxd's 17m cross-platform MAUs in our custom TS engine."
+				Description="Shipped new games, including Fishing, to Bloxd's 17m+ cross-platform MAUs using our custom TypeScript engine. Contributed to scaling infrastructure that supports millions of concurrent players across web and mobile platforms."
 			/>
 			<ExperienceCard
 				Title="Orbital Global Group"
