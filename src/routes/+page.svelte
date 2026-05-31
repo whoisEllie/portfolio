@@ -73,7 +73,7 @@
 	</div>
 	<div class="scrolling">
 		<div>
-			I'm a game & software developer with a deep love for technical design. <br /><br />
+			I'm a game & software developer with a deep love for technical design, based in London, UK. <br /><br />
 
 			Currently, I work as a software engineer at <a href="#bloxd">Bloxd</a>, building and
 			maintaining multiplayer games for millions of players around the world. In my spare time, I
